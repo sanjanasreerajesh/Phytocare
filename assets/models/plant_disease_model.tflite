@@ -1,0 +1,4 @@
+PLACEHOLDER - Replace with real .tflite model file before production use.
+This file must be a valid TFLite flatbuffer binary.
+Input: [1, 224, 224, 3] float32 (pixels normalised 0.0-1.0)
+Output: [1, 38] float32 (softmax probabilities for 38 disease classes)
